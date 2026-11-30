@@ -26,12 +26,12 @@ SFS provides system-defined policies that can be directly used in IAM. You can a
 -  APIs: REST APIs that can be called by a user who has been granted specific permissions.
 -  Actions: Specific operations that are allowed or denied.
 -  Related actions: Actions on which a specific action depends to take effect. When assigning permissions for the action to a user, you also need to assign permissions for the related actions.
--  IAM Project: Authorization scope of a custom policy. A custom policy can be applied to IAM projects and takes effect for the user groups in IAM projects.
+-  IAM projects: Authorization scope of custom policies. Policies that contain actions for IAM can be used and applied for IAM.
 
-   .. note::
+.. note::
 
-      The check mark (Y) and cross symbol (x) indicate that an action takes effect or does not take effect for the corresponding type of projects.
+   The check mark (Y) and cross symbol (x) indicate that an action takes effect or does not take effect for the corresponding type of projects.
 
 SFS supports the following actions that can be defined in custom policies:
 
--  :ref:`SFS Turbo Actions <sfs_02_0083>`, including actions supported by all SFS Turbo file system APIs, such as the APIs for creating file systems, querying file system lists, querying details about a single file system, and deleting file systems.
+-  :ref:`SFS Turbo Actions <sfs_02_0083>`, including actions supported by all SFS Turbo file system APIs, such as the APIs for creating a file system, listing file systems, querying details about a file system, and deleting a file system.

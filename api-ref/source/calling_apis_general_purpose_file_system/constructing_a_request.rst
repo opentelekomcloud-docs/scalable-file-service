@@ -36,7 +36,7 @@ The following provides a common URI format. The parameters in square brackets [ 
 
 .. important::
 
-   All API requests except those for the file system list must contain the file system name. Based on the DNS resolution performance and reliability, SFS requires that the file system name must be placed in front of the **domain** when a request carrying a file system name is constructed to form a third-level domain name, also mentioned as virtual hosting access domain name.
+   All API requests except those for the file system list must contain the file system name. To ensure the performance and reliability of DNS resolution, SFS requires that any request including a file system name must place the file system name before the domain name when constructing the URL. This creates a three-level domain name, also known as a virtual-hosted-style domain name.
 
 Request Method
 --------------
@@ -50,7 +50,7 @@ HTTP methods, which are also called operations or actions, specify the type of o
    +=========+==========================================================================================+
    | GET     | Requests the server to return specific resources, for example, to list file systems.     |
    +---------+------------------------------------------------------------------------------------------+
-   | PUT     | Requests the server to update specific resources, for example, creating file systems.    |
+   | PUT     | Requests the server to update specific resources, for example, to create file systems.   |
    +---------+------------------------------------------------------------------------------------------+
    | POST    | Requests a server to add resources or perform special operations.                        |
    +---------+------------------------------------------------------------------------------------------+
@@ -64,7 +64,7 @@ HTTP methods, which are also called operations or actions, specify the type of o
 Request Headers
 ---------------
 
-Refers to optional and additional request fields, for example a field required by a specific URI or HTTP method. :ref:`Table 3 <sfs_02_0101__en-us_topic_0000001263228726_table25197309>` describes some common request header fields.
+Optional and additional request fields, for example a field required by a specific URI or HTTP method. :ref:`Table 3 <sfs_02_0101__en-us_topic_0000001263228726_table25197309>` describes some common request header fields.
 
 .. _sfs_02_0101__en-us_topic_0000001263228726_table25197309:
 

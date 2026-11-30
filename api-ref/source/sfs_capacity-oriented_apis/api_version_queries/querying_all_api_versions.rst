@@ -10,7 +10,7 @@ Function
 
 This API is used to query all available versions of APIs provided by SFS.
 
-To support function extension, SFS APIs can be distinguished by version. SFS has two types API version IDs:
+To support function extension, SFS APIs can be distinguished by version. SFS has two types of API version IDs:
 
 Major version: Independent URL. For example: **v1** and **v2**.
 

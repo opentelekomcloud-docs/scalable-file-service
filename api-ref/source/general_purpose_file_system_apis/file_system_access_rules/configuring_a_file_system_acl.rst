@@ -12,7 +12,7 @@ This API is used to configure a file system ACL.
 
 .. note::
 
-   After the ACL is configured, the configuration takes about 30 second to take effect.
+   After the ACL is configured, the configuration takes about 30 seconds to take effect.
 
 URI
 ---

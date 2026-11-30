@@ -108,7 +108,7 @@ Querying the ID of a KMS Key on the Console
 #. On the **Custom Keys** tab, copy the ID of the desired key.
 
 
-   .. figure:: /_static/images/en-us_image_0000002542835887.png
+   .. figure:: /_static/images/en-us_image_0000002780177816.png
       :alt: **Figure 1** Copying the key ID
 
       **Figure 1** Copying the key ID
@@ -125,7 +125,7 @@ Creating a KMS Key and Obtaining Its ID on the Console
 3. Click **Create Key** in the upper right corner. On the displayed page, set the parameters and click **OK**.
 
 
-   .. figure:: /_static/images/en-us_image_0000002511210156.png
+   .. figure:: /_static/images/en-us_image_0000002780217776.png
       :alt: **Figure 2** Creating a key
 
       **Figure 2** Creating a key
@@ -133,7 +133,7 @@ Creating a KMS Key and Obtaining Its ID on the Console
 4. On the **Custom Keys** tab, copy the ID of the desired key.
 
 
-   .. figure:: /_static/images/en-us_image_0000002511370156.png
+   .. figure:: /_static/images/en-us_image_0000002780177814.png
       :alt: **Figure 3** Copying the key ID
 
       **Figure 3** Copying the key ID
