@@ -8,7 +8,7 @@ Creating a File System
 Scenarios
 ---------
 
-A file system is a container that store files in SFS. You need to create a file system before storing data in SFS.
+A file system is a container that stores files in SFS. You need to create a file system before storing data in SFS.
 
 The following describes how to call the API for :ref:`Creating a File System <sfs_02_0112>` in a region. For details, see :ref:`Calling APIs (General Purpose File System) <sfs_02_0100>`.
 

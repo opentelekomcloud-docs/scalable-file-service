@@ -9,7 +9,7 @@ This section describes how to use APIs by calling an API to create an SFS Turbo 
 
 .. note::
 
-   The token obtained from IAM is valid for only 24 hours. If you want to use one token for authentication, you can cache it to avoid frequently calling.
+   The token obtained from IAM is valid for only 24 hours. If you want to use one token for authentication, you can cache it to avoid frequent API calls.
 
 Involved APIs
 -------------

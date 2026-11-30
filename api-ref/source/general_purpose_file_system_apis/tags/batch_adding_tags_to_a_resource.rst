@@ -10,6 +10,11 @@ Function
 
 This API is used to batch add tags for a general purpose file system. You can add up to 20 tags to a resource.
 
+Constraints
+-----------
+
+When adding tags to a general purpose file system via this API, ensure that the project ID in the request URI and the one in your authentication token both match the project the file system belongs to. This means that tags can only be added within the file system's project. Cross-project tagging is not supported. For details about how to obtain the project ID, see :ref:`Obtaining a Project ID <sfs_02_0090>`.
+
 URI
 ---
 

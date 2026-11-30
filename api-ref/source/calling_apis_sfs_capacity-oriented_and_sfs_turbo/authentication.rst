@@ -18,12 +18,12 @@ AK/SK Authentication
    -  AK/SK authentication supports API requests with a body not larger than 12 MB. For API requests with a larger body, token authentication is recommended.
    -  API Gateway checks the time format and compares the request time with the time when API Gateway received the request. If the time difference exceeds 15 minutes, API Gateway will reject the request. So, the local time on the client must be synchronized with the clock server to avoid a large offset in the value of **X-Sdk-Date** in the request header.
 
-In AK/SK authentication, an AK/SK pair is used to sign requests and the signature is then added to the requests for authentication.
+In AK/SK authentication, an AK/SK pair is used to sign a request and the signature is then added to the request header for identity verification.
 
 -  AK: access key ID, which is a unique identifier used in conjunction with a secret access key to sign requests cryptographically.
 -  SK: secret access key, which is used in conjunction with an AK to sign requests cryptographically. It identifies a request sender and prevents the request from being modified.
 
-In AK/SK authentication, you can use an AK/SK pair to sign requests based on the signature algorithm or using the signing SDK.
+In AK/SK authentication, you can use an AK/SK pair to sign requests based on a signature algorithm or using the signing SDK.
 
 .. note::
 
@@ -39,7 +39,7 @@ Token Authentication
 
 A token specifies temporary permissions in a computer system. During API authentication using a token, the token is added to requests to get permissions for calling the API. You can obtain a token by calling the `Obtaining a User Token <https://docs.otc.t-systems.com/en-us/api/iam/en-us_topic_0057845583.html>`__ API.
 
-IMS is a project-level service. When you call the API, set **auth.scope** in the request body to **project**.
+Calling APIs of this service requires a project-level token. That is, when calling the `Obtaining a User Token <https://docs.otc.t-systems.com/en-us/api/iam/en-us_topic_0057845583.html>`__ API, set **auth.scope** in the request body to **project**.
 
 .. code-block::
 
