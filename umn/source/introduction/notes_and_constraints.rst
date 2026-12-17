@@ -44,7 +44,7 @@ General Purpose File System
 
 -  When general purpose file systems are used as the storage backend of CCE or CCI, you need to empty the file systems before you can delete any PVCs or PVs. If you directly delete the PVCs or PVs, the file systems may fail to be deleted. Check whether the file systems are deleted on the General Purpose File System console.
 
-   Deleting PVCs or PVs takes some time. The billing ends until the corresponding general purpose file systems are deleted.
+   Deleting PVCs or PVs takes some time. The billing does not end until the corresponding general purpose file systems are deleted.
 
 -  When creating an encrypted general purpose file system on the console, you can select only a custom KMS key in the default project. Custom KMS keys in other projects are not supported. To use a custom KMS key in a non-default project, call the API for creating a file system and specify the project ID associated with the KMS key in the request header.
 
@@ -53,13 +53,14 @@ SFS Turbo
 
 -  Only the NFSv3 protocol is supported (NFSv4 is not supported).
 -  A maximum of 500 compute nodes can be mounted to and access a single file system at the same time.
--  The maximum capacity of a single file system is 32 TB, and the maximum size of a single file allowed is 320 TB.
+-  An SFS Turbo Standard or Performance file system can be up to 32 TB, a Standard-Enhanced or Performance-Enhanced file system can be up to 320 TB, and a 20 MB/s/TiB, 40 MB/s/TiB, 125 MB/s/TiB, 250 MB/s/TiB, 500 MB/s/TiB, or 1,000 MB/s/TiB file system can be up to 1 PB.
+-  A single file in a Standard, Performance, Standard-Enhanced, or Performance-Enhanced file system can be up to 16 TB, and a single file in a 20 MB/s/TiB, 40 MB/s/TiB, 125 MB/s/TiB, 250 MB/s/TiB, 500 MB/s/TiB, or 1,000 MB/s/TiB file system can be up to 320 TB.
 -  Maximum number of files supported by a single file system = Capacity/16. For example, the maximum number of files supported by a 500 GB file system is 32,768,000 (500 GB/16 KB = 500 x 1024 x 1024/16).
 -  By default, a single directory can contain a maximum of 20 million files.
 
    .. note::
 
-      If you need to execute the **ls**, **du**, **cp**, **chmod**, or **chown** command on a directory, you are advised to place no more than 500,000 files or subdirectories in that directory. Otherwise, requests may take long times as the NFS protocol sends a large number of requests to traverse directory files and requests are queuing up.
+      If you need to perform operations such as **ls**, **du**, **cp**, **chmod**, or **chown** on an entire directory, you are advised to store no more than 500,000 files or subdirectories in a single directory level. Otherwise, requests may take a long time as the NFS protocol needs to send a large number of traversal requests to the server, causing requests to queue up.
 
 -  The maximum full path is 4,096 bytes, and the maximum file name length is 255 bytes.
 -  The maximum soft link length is 1,024 bytes.
