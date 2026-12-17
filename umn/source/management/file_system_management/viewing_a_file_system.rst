@@ -57,19 +57,19 @@ Procedure
 #. Click the name of a file system to view detailed information about the file system.
 
 
-   .. figure:: /_static/images/en-us_image_0000001922045426.png
+   .. figure:: /_static/images/en-us_image_0000002809496489.png
       :alt: **Figure 1** Basic information of an SFS Capacity-Oriented file system
 
       **Figure 1** Basic information of an SFS Capacity-Oriented file system
 
 
-   .. figure:: /_static/images/en-us_image_0000001921884002.png
+   .. figure:: /_static/images/en-us_image_0000002780216822.png
       :alt: **Figure 2** Basic information of a general purpose file system
 
       **Figure 2** Basic information of a general purpose file system
 
 
-   .. figure:: /_static/images/en-us_image_0000001921889038.png
+   .. figure:: /_static/images/en-us_image_0000002780176878.png
       :alt: **Figure 3** Basic information of an SFS Turbo file system
 
       **Figure 3** Basic information of an SFS Turbo file system
@@ -82,4 +82,4 @@ Procedure
    -  You can use more than one tag for a combination search. Each time after a key and a value are entered, click |image1|. The added search criteria are displayed under the text boxes. When more than one tag is added, they will be applied together for a combination search. A maximum of 20 tags can be added at a time.
    -  You can click **Reset** under the search criteria to reset.
 
-.. |image1| image:: /_static/images/en-us_image_0000001476183046.png
+.. |image1| image:: /_static/images/en-us_image_0000002809496487.png

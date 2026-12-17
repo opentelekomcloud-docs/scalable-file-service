@@ -9,4 +9,4 @@ SFS Capacity-Oriented file systems cannot be mounted across regions. A file syst
 
 General purpose file systems can be mounted across AZs in the same region, but cannot be mounted across regions.
 
-SFS Turbo file systems can be mounted across AZs in the same region, but cannot be mounted across regions. However, if you have used Cloud Connect to enable cross-region communication, SFS Turbo file system can be mounted across regions by specified IP address.
+SFS Turbo file systems can be mounted across AZs in the same region, but they cannot be mounted across regions. However, if you have used Cloud Connect to enable cross-region communication, an SFS Turbo file system can be mounted across regions using a specified IP address.

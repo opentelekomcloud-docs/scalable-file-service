@@ -30,7 +30,7 @@ Procedure
       Only file systems whose statuses are **Available**, **Unavailable**, or **Creation failed** can be deleted.
 
 
-   .. figure:: /_static/images/en-us_image_0000001921910840.png
+   .. figure:: /_static/images/en-us_image_0000002780177062.png
       :alt: **Figure 1** Deleting an SFS Turbo file system
 
       **Figure 1** Deleting an SFS Turbo file system

@@ -8,7 +8,7 @@ Enterprise Website/App Background
 Context
 -------
 
-For I/O-intensive website services, SFS Turbo can provide shared website source code directories and storage for multiple web servers, enabling low-latency and high-IOPS concurrent shared access. Features of such services are as follows:
+For I/O-intensive website workloads, SFS Turbo provides shared source code directories across multiple web servers, delivering low-latency, high-IOPS concurrent access. Features of such services are as follows:
 
 -  A large number of small files: Static website files need to be stored, including HTML files, JSON files, and static images.
 -  Read I/O intensive: Scope of data reading is large, and data writing is relatively small.

@@ -12,7 +12,7 @@ You can create custom policies in either of the following ways:
 -  Visual editor: Select cloud services, actions, resources, and request conditions. This does not require knowledge of policy syntax.
 -  JSON: Edit JSON policies from scratch or based on an existing policy.
 
-This section provides examples of common custom SFS policies.
+This section provides example custom SFS policies in JSON.
 
 Example Custom Policies
 -----------------------

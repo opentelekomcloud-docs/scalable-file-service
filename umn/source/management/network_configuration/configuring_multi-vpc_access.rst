@@ -38,7 +38,7 @@ Procedure for SFS Capacity-Oriented
 
    .. _sfs_01_0036__fig8892193084618:
 
-   .. figure:: /_static/images/en-us_image_0251350300.png
+   .. figure:: /_static/images/en-us_image_0000002809376381.png
       :alt: **Figure 1** Adding VPCs
 
       **Figure 1** Adding VPCs
@@ -65,7 +65,7 @@ Procedure for SFS Capacity-Oriented
 
    .. _sfs_01_0036__fig3912714184914:
 
-   .. figure:: /_static/images/en-us_image_0251351310.png
+   .. figure:: /_static/images/en-us_image_0000002809376383.png
       :alt: **Figure 2** Adding an authorized address or segment
 
       **Figure 2** Adding an authorized address or segment
@@ -115,7 +115,7 @@ Procedure for General Purpose File System
    :ref:`Table 3 <sfs_01_0036__table334110121292>` describes the parameters.
 
 
-   .. figure:: /_static/images/en-us_image_0000001921916500.png
+   .. figure:: /_static/images/en-us_image_0000002780176860.png
       :alt: **Figure 3** Add VPC
 
       **Figure 3** Add VPC
@@ -139,7 +139,7 @@ Procedure for General Purpose File System
    The **Create VPC Endpoint** page is displayed.
 
 
-   .. figure:: /_static/images/en-us_image_0000001310873016.png
+   .. figure:: /_static/images/en-us_image_0000002780216840.png
       :alt: **Figure 4** Create VPC Endpoint
 
       **Figure 4** Create VPC Endpoint
@@ -219,4 +219,4 @@ A user creates an SFS Capacity-Oriented file system A in VPC-B. The network segm
 
 The user purchases an ECS F that uses the private IP address **192.168.10.22** in the VPC-C network segment **192.168.10.0/24**. If the user wants ECS F to have only the read permission for file system A and its read priority to be lower than that of ECS D, the user needs to add ECS F's private IP address to VPC-C's authorized addresses, set **Read-Write Permission** to **Read-only**, and set **Priority** to an integer between 0 and 100 and greater than the priority set for ECS D.
 
-.. |image1| image:: /_static/images/en-us_image_0222409582.png
+.. |image1| image:: /_static/images/en-us_image_0000002809496493.png

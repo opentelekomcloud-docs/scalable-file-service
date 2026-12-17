@@ -48,10 +48,10 @@ Procedure (Linux)
 
    .. _sfs_01_0025__fig1023252822220:
 
-   .. figure:: /_static/images/en-us_image_0072283477.png
-      :alt: **Figure 1** Updated file content
+   .. figure:: /_static/images/en-us_image_0000002780217020.png
+      :alt: **Figure 1** Updated fstab content
 
-      **Figure 1** Updated file content
+      **Figure 1** Updated fstab content
 
 #. If auto mount fails due to a network issue, add the **sleep** option and a time in front of the mount command in the **rc.local** file, and mount the file system after the NFS service is started.
 
@@ -70,31 +70,31 @@ Field Description
 
 .. table:: **Table 1** Field description
 
-   +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | Field                             | Description                                                                                                                                                                                               |
-   +===================================+===========================================================================================================================================================================================================+
-   | *Mount point*                     | The mount point of the file system to be mounted. Set it to the mount point in the **mount** command in :ref:`Mounting an NFS File System to ECSs (Linux) <en-us_topic_0034428728>`.                      |
-   +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | */local_path*                     | A directory on the ECS used to mount the file system. Set it to the local path in the **mount** command in :ref:`Mounting an NFS File System to ECSs (Linux) <en-us_topic_0034428728>`.                   |
-   +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | nfs                               | The file system or partition mount type. Set it to **nfs**.                                                                                                                                               |
-   +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | vers=3,timeo=600,nolock           | Mount options, used to set mount parameters. Use commas (,) to separate between multiple options.                                                                                                         |
-   |                                   |                                                                                                                                                                                                           |
-   |                                   | -  **vers**: file system version. The value **3** indicates NFSv3.                                                                                                                                        |
-   |                                   | -  **timeo**: waiting time before the NFS client retransmits a request. The unit is 0.1 second. The recommended value is **600**.                                                                         |
-   |                                   | -  **nolock**: specifies whether to lock files on the server using the NLM protocol.                                                                                                                      |
-   +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | 0                                 | Choose whether to back up file systems using the dump command.                                                                                                                                            |
-   |                                   |                                                                                                                                                                                                           |
-   |                                   | -  **0**: not to back up file systems                                                                                                                                                                     |
-   |                                   | -  An integer larger than 0: to back up file systems. A file system with a smaller integer is checked earlier than that with a larger integer.                                                            |
-   +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-   | 0                                 | Choose whether to check file systems using the fsck command when the ECS is starting and specify the sequence for checking file systems.                                                                  |
-   |                                   |                                                                                                                                                                                                           |
-   |                                   | -  **0**: to check file systems                                                                                                                                                                           |
-   |                                   | -  By default, this field is set to **1** for the root directory partition. Other partitions start from **2**, and a partition with a smaller integer is checked earlier than that with a larger integer. |
-   +-----------------------------------+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | Field                             | Description                                                                                                                                                                                            |
+   +===================================+========================================================================================================================================================================================================+
+   | *Mount point*                     | The mount point of the file system to be mounted. Set it to the mount point in the **mount** command in :ref:`Mounting an NFS File System to ECSs (Linux) <en-us_topic_0034428728>`.                   |
+   +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | */local_path*                     | A directory on the ECS used to mount the file system. Set it to the local path in the **mount** command in :ref:`Mounting an NFS File System to ECSs (Linux) <en-us_topic_0034428728>`.                |
+   +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | nfs                               | The file system or partition mount type. Set it to **nfs**.                                                                                                                                            |
+   +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | vers=3,timeo=600,nolock           | Mount options, used to set mount parameters. Use commas (,) to separate between multiple options.                                                                                                      |
+   |                                   |                                                                                                                                                                                                        |
+   |                                   | -  **vers**: file system version. The value **3** indicates NFSv3.                                                                                                                                     |
+   |                                   | -  **timeo**: waiting time before the NFS client retransmits a request. The unit is 0.1 second. The recommended value is **600**.                                                                      |
+   |                                   | -  **nolock**: specifies whether to lock files on the server using the NLM protocol.                                                                                                                   |
+   +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | 0                                 | Choose whether to back up file systems using the dump command.                                                                                                                                         |
+   |                                   |                                                                                                                                                                                                        |
+   |                                   | -  **0**: not to back up file systems                                                                                                                                                                  |
+   |                                   | -  An integer larger than 0: to back up file systems. A file system with a smaller integer is checked earlier than that with a larger integer.                                                         |
+   +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+   | 0                                 | Choose whether to use fsck to check file systems when the ECS is starting and specify the sequence for checking file systems.                                                                          |
+   |                                   |                                                                                                                                                                                                        |
+   |                                   | -  **0**: Do not check.                                                                                                                                                                                |
+   |                                   | -  By default, this field is set to **1** for the root directory. The values for other directories start from **2**, and one with a smaller integer is checked earlier than one with a larger integer. |
+   +-----------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 Procedure (Windows)
 -------------------
@@ -115,7 +115,7 @@ Ensure that an NFS client has been installed on the target server before mountin
       mount -o nolock mount point corresponding drive letter
 
 
-   .. figure:: /_static/images/en-us_image_0000001171982484.png
+   .. figure:: /_static/images/en-us_image_0000002809496679.png
       :alt: **Figure 2** Saving the script
 
       **Figure 2** Saving the script
@@ -140,7 +140,7 @@ Ensure that an NFS client has been installed on the target server before mountin
       ws.Run "Local path and script name of the auto_mount.bat script /start", 0
 
 
-   .. figure:: /_static/images/en-us_image_0000001217262463.png
+   .. figure:: /_static/images/en-us_image_0000002780217018.png
       :alt: **Figure 3** Creating .vbs file
 
       **Figure 3** Creating .vbs file

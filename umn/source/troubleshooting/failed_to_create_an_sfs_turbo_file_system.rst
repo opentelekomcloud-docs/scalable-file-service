@@ -18,7 +18,7 @@ Possible causes are described here in order of how likely they are to occur.
 If the fault persists after you have ruled out one cause, move on to the next one in the list.
 
 
-.. figure:: /_static/images/en-us_image_0000002053408725.png
+.. figure:: /_static/images/en-us_image_0000002809496537.png
    :alt: **Figure 1** Troubleshooting
 
    **Figure 1** Troubleshooting

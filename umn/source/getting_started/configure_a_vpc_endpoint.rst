@@ -39,7 +39,7 @@ Procedure
    The **Create VPC Endpoint** page is displayed.
 
 
-   .. figure:: /_static/images/en-us_image_0000001310873016.png
+   .. figure:: /_static/images/en-us_image_0000002780216840.png
       :alt: **Figure 1** Create VPC Endpoint
 
       **Figure 1** Create VPC Endpoint
@@ -107,4 +107,4 @@ Procedure
 
 #. Go back to the VPC endpoint list and check whether the status of the VPC endpoint changes to **Accepted**. If so, the VPC endpoint has been connected to the VPC endpoint service.
 
-.. |image1| image:: /_static/images/en-us_image_0159365094.png
+.. |image1| image:: /_static/images/en-us_image_0000002780176888.png

@@ -18,7 +18,7 @@ SFS Permissions
 
 By default, new IAM users do not have permissions assigned. You need to add a user to one or more groups, and attach permissions policies or roles to these groups. Users inherit permissions from the groups to which they are added and can perform specified operations on cloud services based on the permissions.
 
-SFS is a project-level service deployed and accessed in specific physical regions. To assign SFS permissions to a user group, specify the scope as region-specific projects and select projects for the permissions to take effect. If **All projects** is selected, the permissions will take effect for the user group in all region-specific projects. When accessing SFS, the users need to switch to a region where they have been authorized to use this service.
+SFS is a project-level service deployed and accessed in specific physical regions. When you grant permissions, scope them to region-specific projects, and then configure the permissions in the project for the target region. The permissions take effect only in that project. If you grant permissions to all projects instead, they take effect in all region-specific projects. To access SFS, switch to the authorized region first.
 
 You can grant users permissions by using roles and policies.
 

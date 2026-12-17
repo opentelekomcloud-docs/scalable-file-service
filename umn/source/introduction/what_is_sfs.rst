@@ -12,7 +12,7 @@ Scalable File Service (SFS) provides scalable, high-performance NAS file storage
 
 .. _en-us_topic_0034428718__fig1762807410259:
 
-.. figure:: /_static/images/en-us_image_0259710043.png
+.. figure:: /_static/images/en-us_image_0000002780216918.png
    :alt: **Figure 1** Accessing SFS
 
    **Figure 1** Accessing SFS
@@ -21,7 +21,7 @@ Compared with traditional shared file storage, SFS has the following advantages:
 
 -  File sharing
 
-   Cloud servers in multiple availability zones (AZs) of the same region can access the same file system concurrently and share files.
+   Cloud servers across multiple availability zones (AZs) in the same region can access the same file system concurrently and share files.
 
 -  Elastic scaling
 
@@ -29,13 +29,13 @@ Compared with traditional shared file storage, SFS has the following advantages:
 
 -  Superior performance
 
-   File system performance increases as capacity grows. SFS can support rapid service growth while ensuring a high data durability.
+   File system performance increases as capacity grows. SFS can support rapid service growth while ensuring high data durability.
 
-   The background storage system supports HDD and SSD storage media. It adopts a distributed architecture and uses full redundant design for modules, eliminating single-node faults.
+   The background storage system supports the HDD, ESSD and SSD storage media. It adopts a distributed architecture and uses fully redundant module designs, eliminating single-node faults.
 
 -  Seamless integration
 
-   SFS supports Network File System (NFS), through which a broad range of applications can read data from and write data to the file system.
+   SFS supports the Network File System (NFS) protocol, through which a broad range of applications can read data from and write data to the file system.
 
 -  Easy operation
 

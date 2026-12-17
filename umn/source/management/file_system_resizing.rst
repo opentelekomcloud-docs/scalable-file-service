@@ -13,7 +13,7 @@ You can expand or shrink the capacity of a file system when needed.
 Constraints
 -----------
 
-SFS Turbo file systems can only have their capacities expanded, not reduced. And only in-use file systems can be expanded.
+SFS Turbo file systems can only have their capacities expanded, not reduced. Only in-use file systems can be expanded.
 
 SFS Capacity-Oriented file systems support resizing, during which services are not affected. Only in-use file systems can be expanded.
 
@@ -34,7 +34,7 @@ The rules for resizing an SFS Capacity-Oriented file system are as follows:
 
 -  Shrinking a file system
 
-   -  When a shrink error or failure occurs on a file system, it takes approximately five minutes for the file system to restore to the available state.
+   -  When a shrink error or failure occurs on a file system, it takes approximately five minutes for the file system to return to the available state.
 
    -  After a shrink operation fails, you can only reattempt to shrink the file system storage capacity but cannot expand it directly.
 
@@ -50,13 +50,13 @@ Procedure
 #. In the file system list, click **Resize** or **Expand Capacity** in the row of the desired file system. A dialog box is displayed.
 
 
-   .. figure:: /_static/images/en-us_image_0251359565.png
+   .. figure:: /_static/images/en-us_image_0000002809496667.png
       :alt: **Figure 1** Resizing an SFS Capacity-Oriented file system
 
       **Figure 1** Resizing an SFS Capacity-Oriented file system
 
 
-   .. figure:: /_static/images/en-us_image_0000001921925536.png
+   .. figure:: /_static/images/en-us_image_0000002780217008.png
       :alt: **Figure 2** Expanding an SFS Turbo file system
 
       **Figure 2** Expanding an SFS Turbo file system

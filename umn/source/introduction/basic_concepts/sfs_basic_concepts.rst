@@ -15,7 +15,7 @@ Network File System (NFS) is a distributed file system protocol that allows diff
 File System
 -----------
 
-A file system provides users with shared file storage through NFS. It is used for accessing network files remotely. After you create a file system on the console, you can mount the file system on multiple cloud servers and access the file system from the servers through the standard POSIX.
+A file system provides users with shared file storage through NFS. It allows remote access to files on the network. After you create a file system on the console, you can mount it on multiple cloud servers and access it from these servers through POSIX.
 
 POSIX
 -----

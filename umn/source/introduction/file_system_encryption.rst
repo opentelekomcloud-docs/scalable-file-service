@@ -22,7 +22,7 @@ Keys used for encrypting SFS Capacity-Oriented and general purpose file systems 
 
 -  Custom keys: Existing or newly created custom keys. For details, see Creating a Key in the *Key Management Service User Guide*.
 
-   If the custom key used by the encrypted file system is disabled or scheduled for deletion, the file system can only be used within a certain period of time (30s by default). Exercise caution in this case.
+   If the custom key used by an encrypted file system is disabled or scheduled for deletion, the file system can only be used within a certain period of time (30 seconds by default). Exercise caution in this case.
 
 SFS Turbo file systems do not have default keys. You can use your existing key or create a key. For details, see section "Creating a Key" in the *Key Management Service User Guide*.
 

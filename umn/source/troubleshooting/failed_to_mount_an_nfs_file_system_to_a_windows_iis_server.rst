@@ -37,14 +37,14 @@ Solution
 
    .. _sfs_01_0061__fig047928192514:
 
-   .. figure:: /_static/images/en-us_image_0251367892.png
+   .. figure:: /_static/images/en-us_image_0000002809376461.png
       :alt: **Figure 1** Mount point
 
       **Figure 1** Mount point
 
    .. _sfs_01_0061__fig1734814414346:
 
-   .. figure:: /_static/images/en-us_image_0156988117.png
+   .. figure:: /_static/images/en-us_image_0000002809376463.png
       :alt: **Figure 2** Physical path
 
       **Figure 2** Physical path

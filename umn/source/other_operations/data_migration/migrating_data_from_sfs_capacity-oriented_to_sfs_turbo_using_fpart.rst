@@ -13,7 +13,7 @@ This section describes how to use fpart to migrate data from SFS Capacity-Orient
 Constraints
 -----------
 
--  This solution is only applicable for the data migration using Linux ECSs.
+-  This solution applies only to data migration using Linux cloud servers.
 -  The Linux ECS, SFS Capacity-Oriented file system, and SFS Turbo file system must be in the same VPC.
 -  This solution is not applicable for SFS Capacity-Oriented file systems using CIFS or those mounted on Windows clients.
 -  If the SFS Turbo file system is used by a CCE cluster, the CCE cluster must be upgraded to version 1.15+, and the everest add-on version must be later than 1.1.13.
@@ -22,23 +22,32 @@ Solution Architecture
 ---------------------
 
 
-.. figure:: /_static/images/en-us_image_0000002381131769.png
-   :alt: **Figure 1** Process of migrating data from SFS Capacity-Oriented to SFS Turbo using fpart
+.. figure:: /_static/images/en-us_image_0000002809376407.png
+   :alt: **Figure 1** Process of migrating data from SFS Capacity-Oriented to SFS Turbo
 
-   **Figure 1** Process of migrating data from SFS Capacity-Oriented to SFS Turbo using fpart
+   **Figure 1** Process of migrating data from SFS Capacity-Oriented to SFS Turbo
 
 Preparations
 ------------
 
 #. Create an SFS Turbo file system in the VPC where the SFS Capacity-Oriented file system resides. If no VPC is available, create one in the same region and then create the SFS Turbo file system. For how to create an SFS Turbo file system, see :ref:`Creating an SFS Turbo File System <en-us_topic_0034428727__section761663912242>`. For details about how to create a VPC, see section "Creating a VPC with a Subnet" in the *Virtual Private Cloud User Guide*.
 
-#. If a Linux ECS is available, skip this step. If not, buy a Linux ECS. You are advised to buy an ECS with 8 or 16 vCPUs. This ECS must be in the VPC where the SFS Capacity-Oriented and SFS Turbo file systems belong and can communicate with the file systems.
+#. If a Linux ECS is available, skip this step. If not, buy a Linux ECS. You are advised to buy an ECS with 8 or 16 vCPUs. Configure the VPC of the ECS to ensure that the ECS can communicate with the SFS Capacity-Oriented and SFS Turbo file systems.
 
-#. Install fpart on the Linux ECS.
+#. Install the fpart tool on the Linux ECS. Use yum to install the tool on CentOS (install the EPEL source before installing fpart) and use apt to install the tool on Ubuntu.
 
-   .. code-block::
+   a. CentOS
 
-      yum -y install fpart rsync
+      .. code-block::
+
+         yum install -y epel-release
+         yum install -y fpart
+
+   b. Ubuntu
+
+      .. code-block::
+
+         apt-get install -y fpart
 
 #. Create two local mount points on the Linux ECS.
 
@@ -50,15 +59,15 @@ Preparations
 
       mkdir /mnt/dst
 
-#. Obtain the mount points of the SFS Capacity-Oriented and SFS Turbo file systems from the console. Then, mount the file systems on the created local mount points (**/mnt/src** and **/mnt/dst**).
+#. Obtain the mount addresses of the SFS Capacity-Oriented and SFS Turbo file systems from the console. Then, run the following commands to mount the SFS Capacity-Oriented file system on the **/mnt/src** directory and the SFS Turbo file system on the **/mnt/dst** directory (The directory names must be **/mnt/src** and **/mnt/dst**):
 
    .. code-block::
 
-      mount -t nfs -o vers=3,timeo=600,nolock <mount-point-of-the-SFS-Capacity-Oriented-file-system> /mnt/src
+      mount -t nfs -o vers=3,timeo=600,nolock <mount-address-of-the-SFS-Capacity-Oriented-file-system> /mnt/src
 
    .. code-block::
 
-      mount -t nfs -o vers=3,timeo=600,nolock <mount-point-of-the-SFS-Turbo-file-system> /mnt/dst
+      mount -t nfs -o vers=3,timeo=600,nolock <mount-address-of-the-SFS-Turbo-file-system> /mnt/dst
 
 #. If the mount fails, install the required tool package by referring to section "Mounting an NFS File System to ECSs (Linux)" in the *Scalable File Service Getting Started*.
 
@@ -124,6 +133,62 @@ Procedure
       -  Check that data in the SFS Turbo file system is the same as that in the SFS Capacity-Oriented file system.
       -  Ensure that services are stopped when you perform this step.
 
+#. Data integrity verification: After the second incremental migration is complete, perform the following operations to verify data integrity. If the file count and data size match and no differences are returned, the data migration is complete.
+
+   a. Compare the file count. Run the following commands on the source and destination servers to check whether the file count is the same:
+
+      .. code-block::
+
+         find /mnt/src -type f | wc -l
+         find /mnt/dst -type f | wc -l
+
+      .. note::
+
+         -  **find**: the command to search for files
+         -  **/mnt/src**: the source mount point, which is the server directory on which the SFS Capacity-Oriented file system is mounted
+         -  **/mnt/dst**: the destination mount point, which is the server directory on which the SFS Turbo file system is mounted
+         -  **-type f**: searches only for files, excluding directories and symbolic links.
+         -  **wc -l**: counts the number of output lines to obtain the file count.
+
+   b. Compare the data size. Run the following commands on the source and destination servers to check whether the total data size is the same:
+
+      .. code-block::
+
+         du -sh /mnt/src/
+         du -sh /mnt/dst/
+
+      .. note::
+
+         -  **du**: the command to collect disk usage statistics
+         -  **-s**: displays only the total size, without listing subdirectories level by level.
+         -  **-h**: converts and displays the size in a human-readable unit, for example, KB, MB, or GB.
+         -  **/mnt/src**: the content in the source mount point, which is the content in the server directory on which the SFS Capacity-Oriented file system is mounted
+         -  **/mnt/dst**: the content in the destination mount point, which is the content in the server directory on which the SFS Turbo file system is mounted
+
+   c. Check for differences. Run the following command to use rsync in dry-run mode to check for file differences:
+
+      .. code-block::
+
+         rsync -avuni --delete /mnt/src/ /mnt/dst/ | grep -E "^(<f|<d|>f|>d|cL|cD)"
+
+      .. note::
+
+         -  **-a**: the archive mode, which recursively transfers files and retains attributes such as permissions, owners, and timestamps
+         -  **-v**: provides detailed output.
+         -  **-u**: skips files that are newer on the destination than on the source.
+         -  **-n**: the dry-run mode, which simulates the process without actually copying files
+         -  **--delete**: checks for files that exist on the destination but are missing on the source.
+         -  **/mnt/src**: the content in the source mount point, which is the content in the server directory on which the SFS Capacity-Oriented file system is mounted (The slash (/) at the end indicates the directory content, not the directory itself.)
+         -  **/mnt/dst**: the content in the destination mount point, which is the content in the server directory on which the SFS Turbo file system is mounted (The slash (/) at the end indicates the directory content, not the directory itself.)
+         -  **grep -E**: uses extended regular expressions to filter lines with differences.
+
+            -  **<f**: files that exist on the source but are missing on the destination
+            -  **<d**: directories that exist on the source but are missing on the destination
+            -  **>f**: files that exist on the destination but are missing on the source
+            -  **>d**: directories that exist on the destination but are missing on the source
+            -  **cL**: lines indicating symbolic link changes
+            -  **cD**: lines indicating directory attribute changes
+
 #. Mounting the SFS Turbo file system: Switch the service to the SFS Turbo file system by mounting all service ECSs (or cloud containers) to the SFS Turbo file system.
 
    **ECS scenario:**
@@ -138,11 +203,11 @@ Procedure
 
       .. code-block::
 
-         mount -t nfs -o vers=3,nolock <mount-point-of-the-SFS-Turbo-file-system>
+         mount -t nfs -o vers=3,nolock <mount-address-of-the-SFS-Turbo-file-system> /mnt/dst
 
    .. caution::
 
-      -  Ensure that the mount parameters and directories are correct. Or, services may be affected.
+      -  Ensure that the mount parameters and directories are correct. Otherwise, services may be affected.
 
 #. The customer restores services and checks whether services are normal.
 
