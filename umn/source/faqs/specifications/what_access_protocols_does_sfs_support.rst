@@ -5,4 +5,4 @@
 What Access Protocols Does SFS Support?
 =======================================
 
-SFS Capacity-Oriented and SFS Turbo all support the standard NFSv3 protocol.
+SFS supports the standard network file protocol NFSv3.

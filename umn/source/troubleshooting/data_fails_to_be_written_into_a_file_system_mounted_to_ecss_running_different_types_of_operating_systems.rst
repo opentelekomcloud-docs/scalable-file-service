@@ -29,7 +29,7 @@ Solution
 
    .. _sfs_01_0060__fig103481655182917:
 
-   .. figure:: /_static/images/en-us_image_0123076280.png
+   .. figure:: /_static/images/en-us_image_0000002809496553.png
       :alt: **Figure 1** Entering the directory
 
       **Figure 1** Entering the directory
@@ -38,7 +38,7 @@ Solution
 
    .. _sfs_01_0060__fig56963212379:
 
-   .. figure:: /_static/images/en-us_image_0132187573.png
+   .. figure:: /_static/images/en-us_image_0000002780176932.png
       :alt: **Figure 2** Adding values
 
       **Figure 2** Adding values

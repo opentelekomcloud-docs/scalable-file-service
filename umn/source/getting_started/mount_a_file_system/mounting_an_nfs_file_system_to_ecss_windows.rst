@@ -41,7 +41,7 @@ Procedure
 
       .. _en-us_topic_0105224109__fig5988173610457:
 
-      .. figure:: /_static/images/en-us_image_0105365714.png
+      .. figure:: /_static/images/en-us_image_0000002809496671.png
          :alt: **Figure 1** Server Manager
 
          **Figure 1** Server Manager
@@ -50,7 +50,7 @@ Procedure
 
       .. _en-us_topic_0105224109__fig598816362459:
 
-      .. figure:: /_static/images/en-us_image_0105366557.png
+      .. figure:: /_static/images/en-us_image_0000002780177056.png
          :alt: **Figure 2** Wizard for adding roles and features
 
          **Figure 2** Wizard for adding roles and features
@@ -59,7 +59,7 @@ Procedure
 
       .. _en-us_topic_0105224109__fig1998863615458:
 
-      .. figure:: /_static/images/en-us_image_0105369597.png
+      .. figure:: /_static/images/en-us_image_0000002809376573.png
          :alt: **Figure 3** Selecting the server for NFS
 
          **Figure 3** Selecting the server for NFS
@@ -68,7 +68,7 @@ Procedure
 
       .. _en-us_topic_0105224109__fig398666640:
 
-      .. figure:: /_static/images/en-us_image_0132330932.png
+      .. figure:: /_static/images/en-us_image_0000002780177044.png
          :alt: **Figure 4** Selecting the NFS client
 
          **Figure 4** Selecting the NFS client
@@ -79,7 +79,7 @@ Procedure
 
       .. _en-us_topic_0105224109__fig773834418456:
 
-      .. figure:: /_static/images/en-us_image_0105371941.png
+      .. figure:: /_static/images/en-us_image_0000002780177038.png
          :alt: **Figure 5** Administrative tools
 
          **Figure 5** Administrative tools
@@ -88,14 +88,14 @@ Procedure
 
       .. _en-us_topic_0105224109__fig47381445453:
 
-      .. figure:: /_static/images/en-us_image_0105373154.png
+      .. figure:: /_static/images/en-us_image_0000002780217012.png
          :alt: **Figure 6** Services for NFS
 
          **Figure 6** Services for NFS
 
       .. _en-us_topic_0105224109__fig8738344144513:
 
-      .. figure:: /_static/images/en-us_image_0105374234.png
+      .. figure:: /_static/images/en-us_image_0000002780177052.png
          :alt: **Figure 7** Client for NFS properties
 
          **Figure 7** Client for NFS properties
@@ -114,14 +114,14 @@ Procedure
 
    .. _en-us_topic_0105224109__fig212663513297:
 
-   .. figure:: /_static/images/en-us_image_0251323172.png
+   .. figure:: /_static/images/en-us_image_0000002809376565.png
       :alt: **Figure 8** Mount point
 
       **Figure 8** Mount point
 
    .. _en-us_topic_0105224109__fig13957194774517:
 
-   .. figure:: /_static/images/en-us_image_0105396156.png
+   .. figure:: /_static/images/en-us_image_0000002809376571.png
       :alt: **Figure 9** Running the command
 
       **Figure 9** Running the command
@@ -132,14 +132,14 @@ Procedure
 
    .. _en-us_topic_0105224109__fig1120010188467:
 
-   .. figure:: /_static/images/en-us_image_0108360730.png
+   .. figure:: /_static/images/en-us_image_0000002809376553.png
       :alt: **Figure 10** Successful mounting
 
       **Figure 10** Successful mounting
 
    .. note::
 
-      To distinguish different file systems mounted on an ECS, you can rename file systems by right-clicking a file system and choose **Rename**.
+      To distinguish different file systems mounted on an ECS, you can rename file systems by right-clicking a file system and choosing **Rename**.
 
 Troubleshooting
 ---------------
@@ -152,7 +152,7 @@ If a file system is mounted to a Linux ECS and a Windows ECS, on the Windows ECS
 
    .. _en-us_topic_0105224109__fig103481655182917:
 
-   .. figure:: /_static/images/en-us_image_0132187564.png
+   .. figure:: /_static/images/en-us_image_0000002809376569.png
       :alt: **Figure 11** Entering the directory
 
       **Figure 11** Entering the directory
@@ -161,11 +161,11 @@ If a file system is mounted to a Linux ECS and a Windows ECS, on the Windows ECS
 
    .. _en-us_topic_0105224109__fig56963212379:
 
-   .. figure:: /_static/images/en-us_image_0132187573.png
+   .. figure:: /_static/images/en-us_image_0000002780176932.png
       :alt: **Figure 12** Adding values
 
       **Figure 12** Adding values
 
 #. After modifying the registry, restart the server for the modification to take effect.
 
-.. |image1| image:: /_static/images/en-us_image_0110722360.png
+.. |image1| image:: /_static/images/en-us_image_0000002780177036.png

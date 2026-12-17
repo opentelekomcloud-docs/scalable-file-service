@@ -24,12 +24,12 @@ Procedure
 
 #. Assign the permissions of user **root** to the non-**root** user.
 
-   a. Run the **chmod 777 /etc/sudoers** command to change the **sudoers** file to be editable.
+   a. Run **chmod 777 /etc/sudoers** to make the **sudoers** file editable.
 
    b. Use the **which** command to view the **mount** and **umount** command paths.
 
 
-      .. figure:: /_static/images/en-us_image_0000001331394458.png
+      .. figure:: /_static/images/en-us_image_0000002809496503.png
          :alt: **Figure 1** Viewing command paths
 
          **Figure 1** Viewing command paths
@@ -39,7 +39,7 @@ Procedure
    d. Add a common user under the **root** account. In this example, user **Mike** is added.
 
 
-      .. figure:: /_static/images/en-us_image_0153998681.png
+      .. figure:: /_static/images/en-us_image_0000002809376399.png
          :alt: **Figure 2** Adding a user
 
          **Figure 2** Adding a user
@@ -50,7 +50,7 @@ Procedure
 
 #. Log in to the ECS as user **Mike**.
 
-#. Run the following command to mount the file system. For details about the mounting parameters, see :ref:`Table 1 <sfs_01_0100__table0741121164416>`.
+#. Run the following command to mount the file system. :ref:`Table 1 <sfs_01_0100__table0741121164416>` describes the mount parameters.
 
    **sudo mount -t nfs -o vers=3,timeo=600,noresvport,nolock** *Mount point* *Local path*
 

@@ -13,7 +13,7 @@ This section describes how to use fpart to migrate data from SFS Capacity-Orient
 Constraints
 -----------
 
--  This solution is only applicable for the data migration using Linux ECSs.
+-  This solution is applicable only to data migration using Linux cloud servers.
 -  This solution is not applicable for SFS Capacity-Oriented file systems using CIFS or those mounted on Windows clients.
 -  The Linux ECS, SFS Capacity-Oriented file system, and general-purpose file system must be in the same VPC.
 -  If the general-purpose file system is used by a CCE cluster, the CCE cluster must be upgraded to version 1.19.10, and the everest add-on version must be later than 2.0.9.
@@ -22,7 +22,7 @@ Solution Architecture
 ---------------------
 
 
-.. figure:: /_static/images/en-us_image_0000002377672905.png
+.. figure:: /_static/images/en-us_image_0000002809496479.png
    :alt: **Figure 1** Process of migrating data from SFS Capacity-Oriented to General-Purpose File System using fpart
 
    **Figure 1** Process of migrating data from SFS Capacity-Oriented to General-Purpose File System using fpart
@@ -52,7 +52,7 @@ Preparations
 
       mkdir /mnt/dst
 
-#. Obtain the mount points of the SFS Capacity-Oriented file system and general-purpose file system from the console. Then, mount the file systems on the created local mount points (**/mnt/src** and **/mnt/dst**).
+#. Obtain the mount points of the SFS Capacity-Oriented file system and the general-purpose file system from the console. Then, run the following commands to mount the SFS Capacity-Oriented file system on the **/mnt/src** directory and the general-purpose file system on the **/mnt/dst** directory:
 
    .. code-block::
 
@@ -60,7 +60,7 @@ Preparations
 
    .. code-block::
 
-      mount -t nfs -o vers=3,timeo=600,nolock  <mount-point-of-the-general-purpose-file-system> mnt/dst
+      mount -t nfs -o vers=3,timeo=600,nolock  <mount-point-of-the-general-purpose-file-system> /mnt/dst
 
 #. If the mount fails, install the required tool package by referring to section "Mounting an NFS File System to ECSs (Linux)" in the *Scalable File Service Getting Started*.
 
@@ -146,7 +146,7 @@ Procedure
 
    .. caution::
 
-      -  Ensure that the mount parameters and directories are correct. Or, services may be affected.
+      -  Ensure that the mount parameters and directories are correct. Otherwise, services may be affected.
 
 #. The customer restores services and checks whether services are normal.
 

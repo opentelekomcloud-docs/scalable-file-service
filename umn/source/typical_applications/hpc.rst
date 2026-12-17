@@ -15,7 +15,7 @@ HPC is short for high-performance computing. An HPC system or environment is mad
 
    -  Bioinformatics: To sequence, stitch, and compare genes.
    -  Molecular dynamics: To simulate the changes of proteins at molecular and atomic levels.
-   -  New drug R&D: To complete high-throughput screening (HTS) to shorten the R&D cycle and reduce the investment.
+   -  New drug R&D: To complete high-throughput screening (HTS) to greatly shorten the R&D cycle and reduce the investment.
 
 -  Energy exploration: Field operations, geologic prospecting, geological data processing and interpretation, and identification of oil and gas reservoirs all require large memory and high bandwidth of the file system.
 -  Image rendering: Image processing, 3D rendering, and frequent processing of small files require high read/write performance, large capacity, and high bandwidth of file systems.
@@ -23,7 +23,7 @@ HPC is short for high-performance computing. An HPC system or environment is mad
 
 SFS is a shared storage service based on file systems. It features high-speed data sharing, dynamic storage tiering, as well as on-demand, smooth, and online resizing. These outstanding features empower SFS to meet the demanding requirements of HPC on storage capacity, throughput, IOPS, and latency.
 
-A biological company needs to perform plenty of gene sequencing using software. However, due to the trivial steps, slow deployment, complex process, and low efficiency, self-built clusters are reluctant to keep abreast of business development. However, things are getting better since the company resorted to professional HPC service process management software. With massive compute and storage resource of the cloud platform, the initial investment and cost during O&M are greatly reduced, the service rollout time is shortened, and efficiency is boosted.
+A biological company needs to run large-scale gene sequencing workloads. However, due to cumbersome steps, slow deployment, complex processes, and low efficiency, their self-built clusters are struggling to keep up with business growth. Things have improved since the company adopted professional HPC service process management software. With massive compute and storage resources of the cloud platform, the initial investment and cost during O&M are greatly reduced, service rollout is faster, and efficiency is boosted.
 
 Configuration Process
 ---------------------

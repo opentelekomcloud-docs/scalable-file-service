@@ -83,5 +83,5 @@ This section describes how to disable an existing tracker on the CTS console. Af
 
 #. After the tracker is disabled, the available operation changes from **Disable** to **Enable**. To enable the tracker again, click **Enable** and then click **Yes**. The system will start recording operations again.
 
-.. |image1| image:: /_static/images/en-us_image_0113383875.jpg
-.. |image2| image:: /_static/images/en-us_image_0113383875.jpg
+.. |image1| image:: /_static/images/en-us_image_0000002780217834.jpg
+.. |image2| image:: /_static/images/en-us_image_0000002780217834.jpg

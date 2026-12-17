@@ -30,7 +30,7 @@ Solution
       rpm -qa|grep nfs
 
 
-   .. figure:: /_static/images/en-us_image_0205874230.png
+   .. figure:: /_static/images/en-us_image_0000002809376467.png
       :alt: **Figure 1** Checking whether the software package has been installed
 
       **Figure 1** Checking whether the software package has been installed
@@ -42,13 +42,13 @@ Solution
       yum -y install nfs-utils
 
 
-   .. figure:: /_static/images/en-us_image_0205880095.png
+   .. figure:: /_static/images/en-us_image_0000002780176950.png
       :alt: **Figure 2** Executing the installation command
 
       **Figure 2** Executing the installation command
 
 
-   .. figure:: /_static/images/en-us_image_0205880066.png
+   .. figure:: /_static/images/en-us_image_0000002780216914.png
       :alt: **Figure 3** Successful installation
 
       **Figure 3** Successful installation

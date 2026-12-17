@@ -30,7 +30,7 @@ Linux OS
 
    .. note::
 
-      Before running the **umount** command, stop all read and write operations related to the file system and exit from the local path. Or, the unmounting will fail.
+      Before running the **umount** command, stop all read and write operations on this file system and exit the local path. Otherwise, the unmount operation will fail.
 
 Windows OS
 ----------
@@ -45,7 +45,7 @@ Windows OS
 #. Right-click the file system to be unmounted and choose **Disconnect**.
 
 
-   .. figure:: /_static/images/en-us_image_0000001268123369.png
+   .. figure:: /_static/images/en-us_image_0000002780176864.png
       :alt: **Figure 1** Unmounting
 
       **Figure 1** Unmounting

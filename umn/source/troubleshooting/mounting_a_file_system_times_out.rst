@@ -8,7 +8,7 @@ Mounting a File System Times Out
 Symptom
 -------
 
-When a file system was mounted to a cloud server using the **mount** command, message **timed out** was returned.
+When a file system was mounted to a cloud server using the **mount** command, message "timed out" was returned.
 
 Possible Causes
 ---------------
@@ -28,7 +28,7 @@ Solution
 
 -  Cause 1 and Cause 2: The network status is not stable or the network connection is abnormal.
 
-   Re-mount the file system after the network issue is addressed.
+   Remount the file system after the network issue is addressed.
 
    -  If the mount is successful, no further action is required.
    -  If the problem persists, see the solution for cause 3.
@@ -50,7 +50,7 @@ Solution
       Modify the **/etc/resolv.conf** configuration file, configure the correct tenant DNS, and run **vi /etc/resolv.conf** to edit the **/etc/resolv.conf** file. Add the DNS server IP address above the existing nameserver information. The DNS server IP address is 100.125.4.25.
 
 
-      .. figure:: /_static/images/en-us_image_0147961692.png
+      .. figure:: /_static/images/en-us_image_0000002809376409.png
          :alt: **Figure 1** Configuring DNS
 
          **Figure 1** Configuring DNS
@@ -67,7 +67,7 @@ Solution
 
          .. _sfs_01_0348__fig93781793919:
 
-         .. figure:: /_static/images/en-us_image_0147961696.png
+         .. figure:: /_static/images/en-us_image_0000002809376417.png
             :alt: **Figure 2** A locked file
 
             **Figure 2** A locked file
@@ -82,14 +82,14 @@ Solution
 
       .. _sfs_01_0348__fig155441710394:
 
-      .. figure:: /_static/images/en-us_image_0147961699.png
+      .. figure:: /_static/images/en-us_image_0000002780216864.png
          :alt: **Figure 3** VPC details
 
          **Figure 3** VPC details
 
       .. _sfs_01_0348__fig056217113912:
 
-      .. figure:: /_static/images/en-us_image_0147961721.png
+      .. figure:: /_static/images/en-us_image_0000002780176890.png
          :alt: **Figure 4** Modifying the DNS
 
          **Figure 4** Modifying the DNS

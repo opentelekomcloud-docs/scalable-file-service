@@ -17,21 +17,21 @@ After creating a file system, you cannot directly access the file system. Instea
 
 .. _sfs_01_0162__fig1830989795513:
 
-.. figure:: /_static/images/en-us_image_0153440615.png
+.. figure:: /_static/images/en-us_image_0000002809496697.png
    :alt: **Figure 1** Process for using SFS Turbo
 
    **Figure 1** Process for using SFS Turbo
 
 .. _sfs_01_0162__fig198881945142515:
 
-.. figure:: /_static/images/en-us_image_0153455845.png
+.. figure:: /_static/images/en-us_image_0000002780217038.png
    :alt: **Figure 2** Process for using SFS Capacity-Oriented
 
    **Figure 2** Process for using SFS Capacity-Oriented
 
 .. _sfs_01_0162__fig22161519194012:
 
-.. figure:: /_static/images/en-us_image_0000002053880478.png
+.. figure:: /_static/images/en-us_image_0000002809496699.png
    :alt: **Figure 3** Process for using General Purpose File System
 
    **Figure 3** Process for using General Purpose File System

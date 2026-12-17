@@ -26,13 +26,13 @@ Procedure
 #. In the file system list, find the file system to which you want to add tags and click its name to go to its details page.
 
 
-   .. figure:: /_static/images/en-us_image_0000002483494348.png
+   .. figure:: /_static/images/en-us_image_0000002780216848.png
       :alt: **Figure 1** Tags of a general purpose file system
 
       **Figure 1** Tags of a general purpose file system
 
 
-   .. figure:: /_static/images/en-us_image_0251361308.png
+   .. figure:: /_static/images/en-us_image_0000002809376405.png
       :alt: **Figure 2** Tags of an SFS Turbo file system
 
       **Figure 2** Tags of an SFS Turbo file system
@@ -41,7 +41,7 @@ Procedure
 
 #. On the **Tags** tab, click **Edit Tag**.
 
-   The Edit Tag dialog box is displayed.
+   The **Edit Tag** dialog box is displayed.
 
 #. Add the key and value of the tag and click **OK**.
 

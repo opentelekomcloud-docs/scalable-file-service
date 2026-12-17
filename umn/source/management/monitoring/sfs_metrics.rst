@@ -66,7 +66,7 @@ Viewing Monitoring Statistics
 
    .. _sfs_01_0047__fig4460418173118:
 
-   .. figure:: /_static/images/en-us_image_0251362180.png
+   .. figure:: /_static/images/en-us_image_0000002780216912.png
       :alt: **Figure 1** Monitoring graphs
 
       **Figure 1** Monitoring graphs

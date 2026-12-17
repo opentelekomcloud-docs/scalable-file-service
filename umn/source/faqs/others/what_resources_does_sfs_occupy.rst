@@ -18,4 +18,4 @@ To ensure that file systems can be used properly, the service occupies the follo
    -  When an SFS Turbo file system is created, the inbound rules of ports 111, 445, 2049, 2051, 2052, and 20048 are enabled in the security group you select. The default source IP address is 0.0.0.0/0. You can change the IP address as required.
    -  If an encrypted SFS Turbo file system is created, the KMS key you select is used for encryption. Note that if the key is deleted, data in the file system cannot be used.
 
-When data is written to the folders of a file system, the running memory of the server is occupied, but the storage space of the server disk is not occupied. The file system uses independent space.
+Writing data to a file system consumes the running memory of the server, but does not occupy the server's disk space. The file system uses independent space.

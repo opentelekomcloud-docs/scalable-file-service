@@ -29,7 +29,7 @@ Expandable to 32 TB, SFS Turbo provides fully hosted shared file storage. It fea
 
 -  High-performance websites
 
-   For I/O-intensive website services, SFS Turbo can provide shared website source code directories for multiple web servers, enabling low-latency and high-IOPS concurrent shared access.
+   For I/O-intensive website workloads, SFS Turbo provides shared source code directories across multiple web servers, delivering low-latency, high-IOPS concurrent access.
 
 -  Log storage
 

@@ -29,7 +29,7 @@ Process Flow
 
 .. _sfs_01_0032__en-us_topic_0000001489537442_fig1351611812271:
 
-.. figure:: /_static/images/en-us_image_0000002419860586.png
+.. figure:: /_static/images/en-us_image_0000002809376425.png
    :alt: **Figure 1** Process of granting SFS Turbo permissions
 
    **Figure 1** Process of granting SFS Turbo permissions
@@ -46,7 +46,7 @@ Process Flow
 
 #. Log in and verify permissions.
 
-   Log in to the SFS console using the created user, and verify that the user only has read permissions for SFS.
+   Log in to the console as the newly created user, switch to the authorized region, and verify the permissions:
 
    -  Choose **Scalable File Service**. Click **Create File System** on the SFS console. If a message appears indicating that you have insufficient permissions to perform the operation, the **SFS Turbo ReadOnlyAccess** policy has already taken effect.
    -  Choose any other service. If a message appears indicating that you have insufficient permissions to access the service, the **SFS Turbo ReadOnlyAccess** policy has already taken effect.

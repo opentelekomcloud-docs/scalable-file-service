@@ -5,7 +5,7 @@
 How Is the SFS Turbo Capacity Quota Calculated?
 ===============================================
 
-When the system calculates the used capacity quota of an SFS Turbo file system, the space used by the system disks on the background VMs are also included. You will not be billed for these spaces. They are only used for quota calculation.
+When the system calculates the used capacity quota of an SFS Turbo file system, the space used by the system disks on the background VMs is also included. You will not be billed for these spaces. They are only used for quota calculation.
 
 Each file system has two background VMs, working in active/standby mode, and each VM uses a 50 GB system disk.
 
