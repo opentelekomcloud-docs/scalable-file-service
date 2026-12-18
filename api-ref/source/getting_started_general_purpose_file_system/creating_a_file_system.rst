@@ -72,7 +72,7 @@ In this example, an Apache HttpClient is used.
                    contentMD5 + "\n" +
                    contentType + "\n" +
                    date + "\n" +
-                   canonicalizedHeaders  + "\n" + canonicalizedResource;
+                   canonicalizedHeaders + "\n" + canonicalizedResource;
 
            System.out.printf("StringToSign:\n[%s]\n\n", stringToSign);
 

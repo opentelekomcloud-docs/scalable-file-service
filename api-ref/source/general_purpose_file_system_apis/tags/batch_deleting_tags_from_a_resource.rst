@@ -8,7 +8,7 @@ Batch Deleting Tags from a Resource
 Function
 --------
 
-This API is used to batch delete tags from a specified resource. System tags cannot be deleted. If any tag to be deleted is not found, a successful result is returned.
+This API is used to batch delete tags from a resource. System tags cannot be deleted. If any tag to be deleted is not found, a successful result is returned.
 
 URI
 ---
@@ -22,7 +22,7 @@ URI
    +=============+===========+========+======================================================================+
    | project_id  | Yes       | String | The project ID.                                                      |
    +-------------+-----------+--------+----------------------------------------------------------------------+
-   | resource_id | Yes       | String | The resource ID, which is the name of a general purpose file system. |
+   | resource_id | Yes       | String | The resource ID, which is the name of a general-purpose file system. |
    +-------------+-----------+--------+----------------------------------------------------------------------+
 
 Request Parameters
@@ -37,15 +37,15 @@ Request Parameters
    |                 |                 |                 |                                    |
    |                 |                 |                 | Example: application/json          |
    +-----------------+-----------------+-----------------+------------------------------------+
-   | X-Auth-Token    | No              | String          | The user token.                    |
+   | X-Auth-Token    | Yes             | String          | The user token.                    |
    +-----------------+-----------------+-----------------+------------------------------------+
 
-.. table:: **Table 2** Request body parameters
+.. table:: **Table 2** Request body parameter
 
    +-----------+-----------+-----------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------+
    | Parameter | Mandatory | Type                                                                                    | Description                                                                                                  |
    +===========+===========+=========================================================================================+==============================================================================================================+
-   | tags      | Yes       | List<:ref:`resource_tag <sfs_03_0002__en-us_topic_0000001886392461_table667613216170>`> | The tag list. For details, see :ref:`Table 3 <sfs_03_0002__en-us_topic_0000001886392461_table667613216170>`. |
+   | tags      | Yes       | List<:ref:`resource_tag <sfs_03_0002__en-us_topic_0000001945897488_table667613216170>`> | The tag list. For details, see :ref:`Table 3 <sfs_03_0002__en-us_topic_0000001945897488_table667613216170>`. |
    +-----------+-----------+-----------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------+
 
 Response Parameters
@@ -56,7 +56,7 @@ None
 Example Request
 ---------------
 
-Batch deleting tags from a general purpose file system whose name is **bucketName** with the project ID **c80a2157ba1d46c0825265947342077c**:
+Batch deleting tags from a general-purpose file system whose name is **bucketName** with the project ID **c80a2157ba1d46c0825265947342077c**:
 
 .. code-block:: text
 
@@ -88,11 +88,11 @@ Status Codes
 
 -  Normal
 
-=========== ==========================
+=========== =================================
 Status Code Description
-=========== ==========================
-204         Resource tags are deleted.
-=========== ==========================
+=========== =================================
+204         Resource tags deleted in a batch.
+=========== =================================
 
 -  Abnormal
 

@@ -10,7 +10,7 @@ Scenarios
 
 SFS provides high-performance network-attached storage (NAS) that is scalable on demand. A shared file system can be shared with multiple Elastic Cloud Servers (ECSs) and Bare Metal Servers (BMSs). If you need a fully hosted shared file storage and want to access a file system on multiple ECSs, SFS is perfect for you.
 
-The following describes how to call the API for :ref:`Creating a Shared File System <sfs_02_0021>`. For details, see :ref:`Making an API Request <sfs_02_0009>`.
+The following describes how to call the API for :ref:`Creating a Shared File System (Deprecated) <sfs_02_0021>`. For details, see :ref:`Making an API Request <sfs_02_0009>`.
 
 Prerequisites
 -------------
