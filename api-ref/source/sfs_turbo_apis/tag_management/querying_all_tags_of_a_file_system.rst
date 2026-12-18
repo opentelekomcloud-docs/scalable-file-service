@@ -76,7 +76,7 @@ Querying tags of the file system whose ID is **77ba6f4b-6365-4895-8dda-bc7142af4
 
 .. code-block:: text
 
-   GET HTTPS://{endpoint}/v1/v1/{project_id}/sfs-turbo/77ba6f4b-6365-4895-8dda-bc7142af4dde/tags
+   GET HTTPS://{endpoint}/v1/{project_id}/sfs-turbo/77ba6f4b-6365-4895-8dda-bc7142af4dde/tags
 
 Example Responses
 -----------------

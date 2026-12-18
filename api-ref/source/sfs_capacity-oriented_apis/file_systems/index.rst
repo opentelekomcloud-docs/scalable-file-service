@@ -5,7 +5,7 @@
 File Systems
 ============
 
--  :ref:`Creating a Shared File System <sfs_02_0021>`
+-  :ref:`Creating a Shared File System (Deprecated) <sfs_02_0021>`
 -  :ref:`Querying All Shared File Systems <sfs_02_0022>`
 -  :ref:`Querying Details About All Shared File Systems <sfs_02_0023>`
 -  :ref:`Querying Details About a Shared File System <sfs_02_0024>`
@@ -17,7 +17,7 @@ File Systems
    :maxdepth: 1
    :hidden: 
 
-   creating_a_shared_file_system
+   creating_a_shared_file_system_deprecated
    querying_all_shared_file_systems
    querying_details_about_all_shared_file_systems
    querying_details_about_a_shared_file_system

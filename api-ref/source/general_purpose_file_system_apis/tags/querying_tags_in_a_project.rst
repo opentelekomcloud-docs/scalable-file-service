@@ -8,7 +8,7 @@ Querying Tags in a Project
 Function
 --------
 
-This API is used to query tags of all resources owned by a tenant in a specified project.
+This API is used to query tags of all resources owned by a tenant in a project.
 
 URI
 ---
@@ -34,7 +34,7 @@ Request Parameters
    |                 |                 |                 |                                    |
    |                 |                 |                 | Example: application/json          |
    +-----------------+-----------------+-----------------+------------------------------------+
-   | X-Auth-Token    | No              | String          | The user token.                    |
+   | X-Auth-Token    | Yes             | String          | The user token.                    |
    +-----------------+-----------------+-----------------+------------------------------------+
 
 Response Parameters
@@ -45,13 +45,13 @@ Response Parameters
    +-----------+-----------+--------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------+
    | Parameter | Mandatory | Type                                                                           | Description                                                                                                  |
    +===========+===========+================================================================================+==============================================================================================================+
-   | tags      | Yes       | List<:ref:`tag <sfs_03_0005__en-us_topic_0000001840191462_table138157172456>`> | The tag list. For details, see :ref:`Table 3 <sfs_03_0005__en-us_topic_0000001840191462_table138157172456>`. |
+   | tags      | Yes       | List<:ref:`tag <sfs_03_0005__en-us_topic_0000001973175757_table138157172456>`> | The tag list. For details, see :ref:`Table 3 <sfs_03_0005__en-us_topic_0000001973175757_table138157172456>`. |
    +-----------+-----------+--------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------+
 
 Example Request
 ---------------
 
-Querying tags using project ID \**c80a2157ba1d46c0825265947342077c**:
+Querying tags in the project whose ID is **c80a2157ba1d46c0825265947342077c**:
 
 .. code-block:: text
 
@@ -86,11 +86,11 @@ Status Codes
 
 -  Normal
 
-=========== =================================
+=========== ==============================
 Status Code Description
-=========== =================================
-200         Resource tags queried by project.
-=========== =================================
+=========== ==============================
+200         Tags in a project are queried.
+=========== ==============================
 
 -  Abnormal
 

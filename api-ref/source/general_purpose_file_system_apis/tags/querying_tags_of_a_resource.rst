@@ -8,7 +8,7 @@ Querying Tags of a Resource
 Function
 --------
 
-This API is used to query tags of a specified resource.
+This API is used to query tags of a resource.
 
 URI
 ---
@@ -22,7 +22,7 @@ URI
    +=============+===========+========+======================================================================+
    | project_id  | Yes       | String | The project ID.                                                      |
    +-------------+-----------+--------+----------------------------------------------------------------------+
-   | resource_id | Yes       | String | The resource ID, which is the name of a general purpose file system. |
+   | resource_id | Yes       | String | The resource ID, which is the name of a general-purpose file system. |
    +-------------+-----------+--------+----------------------------------------------------------------------+
 
 Request Parameters
@@ -37,7 +37,7 @@ Request Parameters
    |                 |                 |                 |                                    |
    |                 |                 |                 | Example: application/json          |
    +-----------------+-----------------+-----------------+------------------------------------+
-   | X-Auth-Token    | No              | String          | The user token.                    |
+   | X-Auth-Token    | Yes             | String          | The user token.                    |
    +-----------------+-----------------+-----------------+------------------------------------+
 
 Response Parameters
@@ -48,23 +48,23 @@ Response Parameters
    +-----------------+-----------------+-----------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------+
    | Parameter       | Mandatory       | Type                                                                                    | Description                                                                                                  |
    +=================+=================+=========================================================================================+==============================================================================================================+
-   | tags            | No              | List<:ref:`resource_tag <sfs_03_0002__en-us_topic_0000001886392461_table667613216170>`> | The tag list. For details, see :ref:`Table 3 <sfs_03_0002__en-us_topic_0000001886392461_table667613216170>`. |
+   | tags            | No              | List<:ref:`resource_tag <sfs_03_0002__en-us_topic_0000001945897488_table667613216170>`> | The tag list. For details, see :ref:`Table 3 <sfs_03_0002__en-us_topic_0000001945897488_table667613216170>`. |
    +-----------------+-----------------+-----------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------+
-   | sys_tags        | No              | List<:ref:`resource_tag <sfs_03_0002__en-us_topic_0000001886392461_table667613216170>`> | The system tag list. This parameter is only available to users with the **op_service** permission.           |
+   | sys_tags        | No              | List<:ref:`resource_tag <sfs_03_0002__en-us_topic_0000001945897488_table667613216170>`> | The system tag list. This parameter is only available to users with the **op_service** permission.           |
    |                 |                 |                                                                                         |                                                                                                              |
-   |                 |                 |                                                                                         | This field contains only one **resource_tag** structure currently.                                           |
+   |                 |                 |                                                                                         | It contains only one resource_tag structure currently.                                                       |
    |                 |                 |                                                                                         |                                                                                                              |
-   |                 |                 |                                                                                         | The key is fixed at **\_sys_enterprise_project_id**.                                                         |
+   |                 |                 |                                                                                         | **key**: **\_sys_enterprise_project_id**                                                                     |
    |                 |                 |                                                                                         |                                                                                                              |
-   |                 |                 |                                                                                         | The value is the ID of an enterprise project. Value **0** indicates the default enterprise project.          |
+   |                 |                 |                                                                                         | **value**: The ID of an enterprise project. Value **0** indicates the default enterprise project.            |
    |                 |                 |                                                                                         |                                                                                                              |
-   |                 |                 |                                                                                         | For details, see :ref:`Table 3 <sfs_03_0002__en-us_topic_0000001886392461_table667613216170>`.               |
+   |                 |                 |                                                                                         | For details, see :ref:`Table 3 <sfs_03_0002__en-us_topic_0000001945897488_table667613216170>`.               |
    +-----------------+-----------------+-----------------------------------------------------------------------------------------+--------------------------------------------------------------------------------------------------------------+
 
 Example Request
 ---------------
 
-Querying tags of a general purpose file system whose name is **bucketName** with the project ID **c80a2157ba1d46c0825265947342077c**:
+Querying tags of a general-purpose file system whose name is **bucketName** with the project ID **c80a2157ba1d46c0825265947342077c**:
 
 .. code-block:: text
 
@@ -93,11 +93,11 @@ Status Codes
 
 -  Normal
 
-=========== ======================
+=========== ===============================
 Status Code Description
-=========== ======================
-200         Resource tags queried.
-=========== ======================
+=========== ===============================
+200         Tags of a resource are queried.
+=========== ===============================
 
 -  Abnormal
 
